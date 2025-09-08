@@ -1,0 +1,5 @@
+{
+  "name": "Spanish Technical Translator",
+  "description": "An application that translates technical English text into Spanish and provides a step-by-step explanation of the instructions using the Gemini API.",
+  "requestFramePermissions": []
+}
